@@ -3,7 +3,7 @@ Se debe descomprimir el archivo rar para ejecutar el proyecto
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/36c4d1b2-8197-449c-94d4-9eefc041d82b" />
 Debe estar encendido Xampp y Mysql
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/61b706d2-a97e-4766-9a2c-940f09629c01" />
-usuario
+Usuario:
 soporte_admin
 password
 dvfj9ZrvUxwe!f
